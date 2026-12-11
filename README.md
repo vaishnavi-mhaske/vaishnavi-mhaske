@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Vaishnavi! 👋
 
-<!--
-**vaishnavi-mhaske/vaishnavi-mhaske** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BE Information Technology Final Year Student
 
-Here are some ideas to get you started:
+💻 **Programming Languages**
+- Java
+- C
+- C++
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📚 **Technical Knowledge**
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms (Learning)
+- Computer Networks
+- Operating Systems
+- Computer Fundamentals
+- Computer Architecture
+- DBMS
+
+🚀 **Currently Learning**
+- Advanced Java
+- Data Structures & Algorithms
+- Backend Development
+- Git & GitHub
+
+🎯 **Career Interests**
+- Software Development
+- Backend Development
+- Problem Solving
+
+📌 **GitHub Goals**
+- Practice coding regularly
+- Improve problem-solving skills
+- Build real-world projects
+- Learn new technologies
+
+Thanks for visiting my profile! 😊
